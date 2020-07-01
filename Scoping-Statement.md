@@ -11,11 +11,10 @@ Between June through September 2020, OSHI will conduct a systematic literature r
 * Gather [list of OSHI-related journals, publications, databases](https://docs.google.com/spreadsheets/d/1_LGdqqPu9Q-FzGGtpB1f_7wdOox5yiegLg4vJ0w9t7A/edit?usp=sharing)
   * Harvest and OCR all articles from journals
   * Identify grey lit (e.g., conference proceedings, etc.). Harvest and OCR presentations, papers, etc.
-* Identify terminology (list found in same [gathering_OSHI_pubs sheet](https://docs.google.
-com/spreadsheets/d/1_LGdqqPu9Q-FzGGtpB1f_7wdOox5yiegLg4vJ0w9t7A/edit?usp=sharing))
+* Identify terminology (list found in same [gathering_OSHI_pubs sheet](https://docs.google.com/spreadsheets/d/1_LGdqqPu9Q-FzGGtpB1f_7wdOox5yiegLg4vJ0w9t7A/edit?usp=sharing))
 * All articles will be saved to [Zotero](https://www.zotero.org/groups/2526176/oshi), which will be cleaned throughout the weeding and review process.
-* Searching articles' reference lists of relevant studies
-  * What articles have cited seminal articles?
+* Search articles' reference lists of seminal studies.
+  * Which articles have cited these seminal studies?
 * Contact OSHI-relevant experts for recommended resources. See [OSHI_people list](https://docs.google.com/spreadsheets/d/19y71AkLBLgXR-8qZuj0GDKc9StLrL2xFfpEvdeMA1g8/edit#gid=0)
 
 ### Organize & Prepare Literature for a coherent review
