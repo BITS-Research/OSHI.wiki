@@ -1,4 +1,4 @@
-This page will define the scope of work for this research. 
+Between June through September 2020, OSHI will conduct a systematic literature review on the development and evolution of the open source hardware and instrumentation landscape. The review will be submitted for publication to [JASIST](https://asistdl.onlinelibrary.wiley.com/journal/23301643?tabActivePane=) by Fall 2020, which will then highlight research gaps to inform a project design that will begin in the Fall.
 
 ### What is Relevant for our review
 * 
@@ -8,10 +8,18 @@ This page will define the scope of work for this research.
 * Potentially: Making and makerspaces - this literature is in my mind too broadly in the DIY space and will be out of scope 
 
 ### Method of Gathering Literature
-* 
+* Gather [list of OSHI-related journals, publications, databases](https://docs.google.com/spreadsheets/d/1_LGdqqPu9Q-FzGGtpB1f_7wdOox5yiegLg4vJ0w9t7A/edit?usp=sharing)
+  * Harvest and OCR all articles from journals
+  * Identify grey lit (e.g., conference proceedings, etc.). Harvest and OCR presentations, papers, etc.
+* Identify terminology (list found in same [gathering_OSHI_pubs sheet](https://docs.google.
+com/spreadsheets/d/1_LGdqqPu9Q-FzGGtpB1f_7wdOox5yiegLg4vJ0w9t7A/edit?usp=sharing))
+* All articles will be saved to [Zotero](https://www.zotero.org/groups/2526176/oshi), which will be cleaned throughout the weeding and review process.
+* Searching articles' reference lists of relevant studies
+  * What articles have cited seminal articles?
+* Contact OSHI-relevant experts for recommended resources. See [OSHI_people list](https://docs.google.com/spreadsheets/d/19y71AkLBLgXR-8qZuj0GDKc9StLrL2xFfpEvdeMA1g8/edit#gid=0)
 
 ### Organize & Prepare Literature for a coherent review
-* 
+* Each article will be identified with a broad topic and a related population/community. Broad topics include: history, evolution, or an empirical study; and related population/community include: hobbyists, specialists, citizen science, and education (maybe). List of tags on [gathering_OSHI_pubs sheet](https://docs.google.com/spreadsheets/d/1_LGdqqPu9Q-FzGGtpB1f_7wdOox5yiegLg4vJ0w9t7A/edit#gid=249229315) 
 
 ### End Goal: Identify Research Gaps for a Fall project
 * 
