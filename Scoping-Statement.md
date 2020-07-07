@@ -1,11 +1,18 @@
 Between June through September 2020, OSHI will conduct a systematic literature review on the development and evolution of the open source hardware and instrumentation landscape. The review will be submitted for publication to [JASIST](https://asistdl.onlinelibrary.wiley.com/journal/23301643?tabActivePane=) by Fall 2020, which will then highlight research gaps to inform a project design that will begin in the Fall.
 
 ### What is Relevant for our review
-* 
+* Open Hardware, open source hardware, and open instrumentation that is either licensed, or documented in some open way (this can be broadly interpreted)
 
 ### What is Not Relevant for our review
-* Human Computation systems
+* Human Computation systems - arrangements which mimic the processing component of a hardware computer 
 * Potentially: Making and makerspaces - this literature is in my mind too broadly in the DIY space and will be out of scope 
+
+### Inclusion criteria 
+* Peer reviewed publications - white papers, or grey literature are out of bounds 
+* English language only 
+* Accessible to our research team - just because we find a citation / mention in a database does not mean that the literature actually exists 
+* Published in date range 2008-2020
+
 
 ### Method of Gathering Literature
 * Gather [list of OSHI-related journals, publications, databases](https://docs.google.com/spreadsheets/d/1_LGdqqPu9Q-FzGGtpB1f_7wdOox5yiegLg4vJ0w9t7A/edit?usp=sharing)
