@@ -5,7 +5,8 @@ Between June through September 2020, OSHI will conduct a systematic literature r
 
 ### What is Not Relevant for our review
 * Human Computation systems - arrangements which mimic the processing component of a hardware computer 
-* Potentially: Making and makerspaces - this literature is in my mind too broadly in the DIY space and will be out of scope 
+* Potentially: Making and makerspaces - this literature is in my mind too broadly in the DIY space and will be out of scope (e.g. etsy)
+* History of licensing and copyright - this is a part of the development of OSH but does not need to be recounted in-depth 
 
 ### Inclusion criteria 
 * Peer reviewed publications - white papers, or grey literature are out of bounds 
