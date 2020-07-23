@@ -2,6 +2,13 @@ Between June through September 2020, OSHI will conduct a systematic literature r
 
 ### What is Relevant for our review
 * Open Hardware, open source hardware, and open instrumentation that is either licensed, or documented in some open way (this can be broadly interpreted)
+* Definition and context of open source
+* Difference between OSS and OSH (bits vs. atoms)
+* History of OSH
+* OSH in education and education of OSH
+* OSH certification process - previous and current practices (Who, what, when, how)
+* Standards and specifications
+* OSH evolution - accessibility, affordability, diversity of fields involved
 
 ### What is Not Relevant for our review
 * Human Computation systems - arrangements which mimic the processing component of a hardware computer 
@@ -13,7 +20,6 @@ Between June through September 2020, OSHI will conduct a systematic literature r
 * English language only 
 * Accessible to our research team - just because we find a citation / mention in a database does not mean that the literature actually exists 
 * Published in date range 2008-2020
-
 
 ### Method of Gathering Literature
 * Gather [list of OSHI-related journals, publications, databases](https://docs.google.com/spreadsheets/d/1_LGdqqPu9Q-FzGGtpB1f_7wdOox5yiegLg4vJ0w9t7A/edit?usp=sharing)
@@ -27,9 +33,11 @@ Between June through September 2020, OSHI will conduct a systematic literature r
 
 ### Organize & Prepare Literature for a coherent review
 * Each article will be identified with a broad topic and a related population/community. Broad topics include: history, evolution, or an empirical study; and related population/community include: hobbyists, specialists, citizen science, and education (maybe). List of tags on [gathering_OSHI_pubs sheet](https://docs.google.com/spreadsheets/d/1_LGdqqPu9Q-FzGGtpB1f_7wdOox5yiegLg4vJ0w9t7A/edit#gid=249229315) 
+* [Lit Review Writing Schedule](https://docs.google.com/spreadsheets/d/1MR_gN0OVkSHb3AN3ZoWZCr7ovKSWNqa_Rm1TKcaplww/edit#gid=0)
+* [Lit Review working paper](https://docs.google.com/document/d/1jBy537DIUENYB4QUbjPZTLfoiVlXc7LpHPxS-R-ijak/edit#heading=h.2urf6775hdah) (WIP)
 
 ### End Goal: Identify Research Gaps for a Fall project
-* 
+*  
 
 --- 
 
