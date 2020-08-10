@@ -33,11 +33,10 @@ Between June through September 2020, OSHI will conduct a systematic literature r
 
 ### Organize & Prepare Literature for a coherent review
 * Each article will be identified with a broad topic and a related population/community. Broad topics include: history, evolution, or an empirical study; and related population/community include: hobbyists, specialists, citizen science, and education (maybe). List of tags on [gathering_OSHI_pubs sheet](https://docs.google.com/spreadsheets/d/1_LGdqqPu9Q-FzGGtpB1f_7wdOox5yiegLg4vJ0w9t7A/edit#gid=249229315) 
-* [Lit Review Writing Schedule](https://docs.google.com/spreadsheets/d/1MR_gN0OVkSHb3AN3ZoWZCr7ovKSWNqa_Rm1TKcaplww/edit#gid=0)
+* [Lit Review Writing Schedule](https://github.com/BITS-Research/OSHI/projects/1)
 * [Lit Review working paper](https://docs.google.com/document/d/1jBy537DIUENYB4QUbjPZTLfoiVlXc7LpHPxS-R-ijak/edit#heading=h.2urf6775hdah) (WIP)
 
 ### End Goal: Identify Research Gaps for a Fall project
-*  
 
 --- 
 
