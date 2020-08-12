@@ -2,6 +2,7 @@ Welcome to the OSHI wiki!
 
 Meeting Agendas:
 
+- [[08.13.2020]]
 - [[08.06.2020]]
 - [[07.31.2020]]
 - [[07.23.2020]]
