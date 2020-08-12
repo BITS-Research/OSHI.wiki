@@ -27,10 +27,10 @@ When/why did the [Google doc](https://docs.google.com/document/d/1cM87eJdXhP_8e9
 
 * Literature Review / Environmental Scan of published online, grey, and scholarly literature about COVID-19 OSH.
 * Gather existing qualitative and quantitative data (i.e. documentation) from directories about OSH-related to COVID-19 devices. These datasets will be classified by these research questions: Where is this data hosted? How is it hosted (e.g. crowsourced, static publication, etc.)? Who contributes? Who has access? What data is included/not included according to OSHWA certification? How do people acces data? Is there evidence of other using this data? Who is using and how are they using this data? What data is relevant in order to use? What is needed to make this data trustworthy and useful?
-  * How does this compare to everday (non-COVID-19) OSH documentation and data?
+  * How does this compare to everyday (non-COVID-19) OSH documentation and data?
 
-**Case Background**: <!-- The description should also include 2-5 paragraphs about the subjects - who makes up the case, what kinds of research methods are used, what kinds of research questions are asked, who is the audience for this research, what are their current data practices, what are the presumed challenges to sharing / reusing / archiving data, etc. These should be preliminary thoughts or ideas that are inferred from background reading or background conversations / experience of the PESD research team. 
-
+**Case Background**: <!-- The description should also include 2-5 paragraphs about the subjects - who makes up the case, what kinds of research methods are used, what kinds of research questions are asked, who is the audience for this research, what are their current data practices, what are the presumed challenges to sharing / reusing / archiving data, etc. These should be preliminary thoughts or ideas that are inferred from background reading or background conversations / experience of the PESD research team. -->
+<!--
 **Units**       
 - A *unit of analysis* is the subject of a case study. 
 - A *unit of observation* is individual measures of the subject (Long, 2004).
@@ -39,23 +39,27 @@ When/why did the [Google doc](https://docs.google.com/document/d/1cM87eJdXhP_8e9
 **Sample Design and Procedures**: The population of this study will mirror the three-part research protocol. This includes: 
 * Environmental Scan: online non-academic publications, grey literature, and scholarly articles. The content (scholarly and non-scholarly) must be published after November 2019, when the COVID-19 outbreak was first announced. This study is focused on OSH-related content created and/or used in response to the pandemic.
 * Qualitative (and quantitative?) Data Collection Survey: documentation and data files related to COVID-19 OSH projects. This study is focused on what type of OSH documentation and data files are made accessible in time-sensitive vs. non-time-sensitive cases. How does this compare to OSHWA Certification and what makes these components reliable? Data will be gathered through select search terms and database and search engine searching, conducted by the researcher(s).  
-* Qualitative Interviews: researchers, engineers, scientists, and makers who have contributed to developing, building, and/or using OSH-related to address the COVID-19 pandemic will participate in semi-structured in-depth interviews in order for researchers to understand their decision-making process and usage behavrios in adopting and investing time to use (or not) OSH to address COVID-19 medical supply needs. The intended sample size will depend on the number of available documented COVID-19 OSH projects. If relevant, the participants will reflect quota sampling of OSH device type or another factor uncovered from the Data Collection Survey protocol. Participants will be recruited through direct contact and/or engaged for recruitment by reaching out through the OSHWA community network. 
+* Qualitative Interviews: researchers, engineers, scientists, and makers who have contributed to developing, building, and/or using OSH-related to address the COVID-19 pandemic will participate in semi-structured in-depth interviews in order for researchers to understand their decision-making process and usage behaviors in adopting and investing time to use (or not) OSH to address COVID-19 medical supply needs. The intended sample size will depend on the number of available documented COVID-19 OSH projects. If relevant, the participants will reflect quota sampling of OSH device type or another factor uncovered from the Data Collection Survey protocol. Participants will be recruited through direct contact and/or engaged for recruitment by reaching out through the OSHWA community network. 
 
 **Data Collection Method**: <!-- Most PESD research will use interviews and archival document analysis as method of data collection. However, it may be useful to document some particular strategies or approaches that will be used for a particular case. -->
+Literature used for the environmental scan will be tracked and recorded using the shared [OSHI Zotero Library](https://www.zotero.org/groups/2526176/oshi). 
 
 **Interview Table**: <!-- The interview table should be an updated list of potential participants, how and when they were recruited (status), where interview was conducted, length of an interview, format of interview, a link to background materials that were used to prepare for interview, link to transcript, etc. It is likely easier to keep this in a google doc - so if this is the case please just provide a link and description of the attributes that are collected for each interviewee. (see example from Bleich and Pekannen, 2015) -->
 
-**Participant Codes**: <!-- Each PESD participant will receive a code that should be used to label files and references to a person (so as to provide some level of privacy). In the `PESD/Logistics` repository there is a document that explains the logic of creating a new code, and a spreadsheet to log all participant codes. Be sure to:
+**Participant Codes**: <!-- Each PESD participant will receive a code that should be used to label files and references to a person (so as to provide some level of privacy). In the `PESD/Logistics` repository there is a document that explains the logic of creating a new code, and a spreadsheet to log all participant codes. Be sure to:-->
+<!-- 
 1. Create a new code for a new case, and record that code in your protocol; and,
 2. Update both of the documentation and the spreadsheet when enrolling participants in a new case. -->
 
-**Participant Profile**: <!-- In preparation for an interview a profile should be developed for each participant. The contents of a profile may vary from case to case, but should include things like:
+**Participant Profile**: <!-- In preparation for an interview a profile should be developed for each participant. The contents of a profile may vary from case to case, but should include things like: -->
+<!--
 - Institutional affiliation
 - Professional Title
 - Career / education history: What field did they get(ting) their PhD in, what department are they affiliated, how do they self describe on website, etc.
 - Current research project: This will be useful for interviews that take a critical incident approach. -->
 
-**CI Scenarios**: <!-- Part of what makes PESD research, and in particular interviews, is our attempt to capture information norms through Contextual Integrity (CI) scenerious. There will be more extensive documentation about this in the `PESD/Logistics` repository, but for the sake of a case protocol what should be recorded is the Contextual Ontology of a given case. This will be a list of values for each parameter in the CI framework, including : 
+**CI Scenarios**: <!-- Part of what makes PESD research, and in particular interviews, is our attempt to capture information norms through Contextual Integrity (CI) scenerious. There will be more extensive documentation about this in the `PESD/Logistics` repository, but for the sake of a case protocol what should be recorded is the Contextual Ontology of a given case. This will be a list of values for each parameter in the CI framework, including : -->
+<!--
 - Data Subject: What is the data about, what kinds of sensitive information might it contain, etc  
 - Senders of Data: Role played by an individual
 - Receivers of Data: Role played by an individual 
