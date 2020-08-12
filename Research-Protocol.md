@@ -1,8 +1,8 @@
 ## OSHI Documentation Research Protocol
 
-[//] # (This is a protocol template for conducting case based research related to the Privacy Encodings for Sensitive Data Project (PESD).  The goal is to systematize the collection of data about different disciplines, domains, or even institutions so that we can generalize from the needs of any one case to develop services and tools to better support the sharing, reuse, and long-term preservation of qualitative (and mixed methods) research data.  
+<!-- This is a protocol template for conducting case based research related to the Privacy Encodings for Sensitive Data Project (PESD).  The goal is to systematize the collection of data about different disciplines, domains, or even institutions so that we can generalize from the needs of any one case to develop services and tools to better support the sharing, reuse, and long-term preservation of qualitative (and mixed methods) research data.  
 
-Researchers involved in developing a new PESD case should, in advance of collecting data, use this template to define key terms, describe the logic of sampling a population, assign research roles and responsibilities, etc. The protocol should be published as a markdown document to a new github repository where all team members can see, comment on, and contribute. Protocols should be updated during the course of the data collection or analysis, but be sure to keep a log of changes.)
+Researchers involved in developing a new PESD case should, in advance of collecting data, use this template to define key terms, describe the logic of sampling a population, assign research roles and responsibilities, etc. The protocol should be published as a markdown document to a new github repository where all team members can see, comment on, and contribute. Protocols should be updated during the course of the data collection or analysis, but be sure to keep a log of changes. -->
 
 ---
 
