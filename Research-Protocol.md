@@ -29,6 +29,8 @@ When/why did the [Google doc](https://docs.google.com/document/d/1cM87eJdXhP_8e9
 * Gather existing qualitative and quantitative data (i.e. documentation) from directories about OSH-related to COVID-19 devices. These datasets will be classified by these research questions: Where is this data hosted? How is it hosted (e.g. crowsourced, static publication, etc.)? Who contributes? Who has access? What data is included/not included according to OSHWA certification? How do people acces data? Is there evidence of other using this data? Who is using and how are they using this data? What data is relevant in order to use? What is needed to make this data trustworthy and useful?
   * How does this compare to everday (non-COVID-19) OSH documentation and data?
 
+Partner organizations: University of Washington Information School (iSchool), University of Washington's [Center for an Informed Public (CIP)](https://www.cip.uw.edu/), [Open Source Hardware Assocation (OSHWA)](https://www.oshwa.org/), and [Helpful Engineering](https://www.helpfulengineering.org/)
+
 **Case Background**: <!-- The description should also include 2-5 paragraphs about the subjects - who makes up the case, what kinds of research methods are used, what kinds of research questions are asked, who is the audience for this research, what are their current data practices, what are the presumed challenges to sharing / reusing / archiving data, etc. These should be preliminary thoughts or ideas that are inferred from background reading or background conversations / experience of the PESD research team. 
 
 **Units**       
