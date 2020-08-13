@@ -12,7 +12,7 @@ Researchers involved in developing a new PESD case should, in advance of collect
 * Crises and OSH Efforts: Making solutions in times of crises
 * How does OSH harden?
 
-**Researcher Roles & Responsibilties**: 
+**Researcher Roles & Responsibilities**: 
 * Nic Weber, PI - Direct and guide the researcher(s) on developing and executing methods, prototypes, and protocols. Support data collection, analysis and reporting, as needed.
 * Sarah Nguyen, Researcher - Conduct literature review, develop and execute research protocol, gather data, evaluate findings, report results academic and community-related publications, and other research related duties, as needed.
 
