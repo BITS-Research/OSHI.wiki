@@ -7,13 +7,14 @@ Researchers involved in developing a new PESD case should, in advance of collect
 
 ---
 
-**Title** : Development, Documentation, & Engagement of Open Source Hardware (In Response to Crisis vs. Non-Crisis Events)
+**Title** : [subject to change] Development, Documentation, & Engagement of Open Source Hardware (In Response to Crisis vs. Non-Crisis Events)
 
 **Researcher Roles & Responsibilties**: 
 * Nic Weber, PI - Direct and guide the researcher(s) on developing and executing methods, prototypes, and protocols. Support data collection, analysis and reporting, as needed.
 * Sarah Nguyen, Researcher - Conduct literature review, develop and execute research protocol, gather data, evaluate findings, report results academic and community-related publications, and other research related duties, as needed.
 
-**Case Objective**: <!-- The description of the case should include 1-3 paragraphs of narrative that provides background information about the logic of selecting this case and how it fits into the work overall. -->
+**Case Objective**: 
+<!-- The description of the case should include 1-3 paragraphs of narrative that provides background information about the logic of selecting this case and how it fits into the work overall. -->
 
 Open source hardware (OSH) has become increasingly affordable, accessible, and relevant due to online source sharing platforms and on-demand manufacturing of computational components (circuit boards), as well as the rise of DIY makers responding to the shortage of PPE during the COVID-19 pandemic. OSH is no longer just for hobbyists building phone chargers but a means to make up for the shortage of medical supplies. This can range from masks to prevent the aerosol spread of the virus, to ventilators for those experiencing extreme symptoms under coronavirus symptoms. In the true fashion of OSH community efforts, scientists, engineers, and makers attempt to develop and disseminate OSH PPE that they've created in a short time period. NSF has funded a number of software projects in order to "safeguard patient data during COVID-19 research" (Milliard, 2020), but what has been done to standardize or optimize the vast information (true or false) about PPE hardware during COVID-19 research. 
 -- Potential RQs: What OSH projects have been developed and shared in response to COVID-19? How did the project develop and what/how did the OSH compendium develop in order to make it accessible?
@@ -21,21 +22,15 @@ Open source hardware (OSH) has become increasingly affordable, accessible, and r
 In their paper "What is the source of OSH" the authors make a case that documentation is critical to and evidence of some form of openness in the development of hardware 'sources'. The empirical basis of this article depends on gathering documentation produced by 132 different OSH products - those that are outside the traditional bounds of OSH studies (not DIY or electronics based). The documentation argument is convincing and interesting - it takes seriously differences in 'source' of software and hardware. There is - in my view - an interesting way to pick up this thread of OSH and build upon existing work in STS and CSCW which focuses on the types and roles of documentation created in techno-scientific projects. So - taking this focus on documentation into the OSH world of Covid-19 related hardware, we could for example try to understand how documentation was consulted, created, and made accessible by volunteers. A good reference for this kind of work in CSCW is https://link.springer.com/article/10.1007/s10606-018-9333-1
 -- Potential RQs: Who is documentation aimed at? How is documentation as a parallel activity to source production conceived of by documenters? What makes the documentation reliable?
 
-OSH provides open cooperatively created information that is free for anyone to use, modify, and reuse, but news information encounters that The Truth Is Paywalled But The Lies Are Free ([Robinson, 2020](https://www.currentaffairs.org/2020/08/the-truth-is-paywalled-but-the-lies-are-free)). What makes OSH reliable in the midst of open source medical devices that they are accepted as true versus news (an equally influential device  on life and society), which is more susceptible to misinformation? 
+OSH provides open cooperatively created information that is free for anyone to use, modify, and reuse, but news information encounters that "The Truth Is Paywalled But The Lies Are Free" ([Robinson, 2020](https://www.currentaffairs.org/2020/08/the-truth-is-paywalled-but-the-lies-are-free)). What makes OSH reliable in the midst of open source medical devices that they are accepted as true versus news (an equally influential device on life and society), which is more susceptible to extrapolation, used/taken out of context, relayed as misinformation? 
 
-When/why did the [Google doc](https://docs.google.com/document/d/1cM87eJdXhP_8e9gJJZ_SnZXdo_huWsBmMzcqYWbhEOg/preview#heading=h.g5x1qk9e28tb) for the beginnings gof Helpful Engineering become obsolete that the branded [website and data](https://www.helpfulengineering.org/volunteer/) become truth?
+When/why did the [Google doc](https://docs.google.com/document/d/1cM87eJdXhP_8e9gJJZ_SnZXdo_huWsBmMzcqYWbhEOg/preview#heading=h.g5x1qk9e28tb) for the beginnings of Helpful Engineering become obsolete that the branded [website and data](https://www.helpfulengineering.org/volunteer/) become reliable and trustworthy? What parts of their OSH protocol made it so that they were able to provide direct action in a short amount of time?
 
 * Literature Review / Environmental Scan of published online, grey, and scholarly literature about COVID-19 OSH.
 * Gather existing qualitative and quantitative data (i.e. documentation) from directories about OSH-related to COVID-19 devices. These datasets will be classified by these research questions: Where is this data hosted? How is it hosted (e.g. crowsourced, static publication, etc.)? Who contributes? Who has access? What data is included/not included according to OSHWA certification? How do people acces data? Is there evidence of other using this data? Who is using and how are they using this data? What data is relevant in order to use? What is needed to make this data trustworthy and useful?
-<<<<<<< HEAD
   * How does this compare to everday (non-COVID-19) OSH documentation and data?
 
 Partner organizations: University of Washington Information School (iSchool), University of Washington's [Center for an Informed Public (CIP)](https://www.cip.uw.edu/), [Open Source Hardware Assocation (OSHWA)](https://www.oshwa.org/), and [Helpful Engineering](https://www.helpfulengineering.org/)
-
-**Case Background**: <!-- The description should also include 2-5 paragraphs about the subjects - who makes up the case, what kinds of research methods are used, what kinds of research questions are asked, who is the audience for this research, what are their current data practices, what are the presumed challenges to sharing / reusing / archiving data, etc. These should be preliminary thoughts or ideas that are inferred from background reading or background conversations / experience of the PESD research team. 
-=======
-  * How does this compare to everyday (non-COVID-19) OSH documentation and data?
->>>>>>> b7692a5cd9b09e4eb1d76cdb563860d06fb110b9
 
 **Case Background**: <!-- The description should also include 2-5 paragraphs about the subjects - who makes up the case, what kinds of research methods are used, what kinds of research questions are asked, who is the audience for this research, what are their current data practices, what are the presumed challenges to sharing / reusing / archiving data, etc. These should be preliminary thoughts or ideas that are inferred from background reading or background conversations / experience of the PESD research team. -->
 <!--
