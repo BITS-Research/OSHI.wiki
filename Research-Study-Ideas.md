@@ -17,20 +17,6 @@ Based on readings and media findings, drop ideas here. These will be discussed f
 OSH](https://devopedia.org/images/article/184/9833.1559536411.jpg)
 -- Potential RQs: Who is documentation aimed at? How is documentation as a parallel activity to source production conceived of by documenters?
 
-* What are the major dilemmas to coordinating hardware work in OSHI? Based on [relcone.org](https://reclone.org/partners/), and similar to [open materials transferring](https://www.openplant.org/openmta/), in making the Bill of Materials (BOM) more accessible
- 
-* Why and how do people build OSHI? This looks at the motivations for each part of OSHI (e.g. documentation, BOM, design plans. etc.)
-  * What other communities, outside of biotech, working with and building OSHI? What communities and subject areas need Open Material Transfer Agreements (OMTA)? Chart of OSHW certified projects in different subject fields ([Bonvoisin, 2017](https://devopedia.org/images/article/184/2643.1559536493.png))
--- Potential RQs: What OSHI communities have been developed in response to COVID-19?
-
-* What are IP diff between OSS and OSH? [Venn diagram comparing OSS to OSHI](https://devopedia.org/images/article/184/7014.1559536300.jpg)
-  * Patents vs copyright vs license leading to OSHI. Stories in which people built OSHI in order to disrupt patents.
--- Potential RQ:
-
-* OSHI business models under different economic and social models
-  * Unfortunately, this is in Francais: Thomas, 2019--Business models for open source hardware. Find an English translation and/or the business models of OSHI according to different economic models. A [table of business opportunities with OSH](https://devopedia.org/images/article/184/9833.1559536411.jpg)
--- Potential RQ: Looking at case studies of OSHI projects under different business models, what practices make OSH sustainable? What makes an OS community sustainable?
-
 * There are established web archiving workflows, and preserving software development and products are gaining support, but there is little to no work on the FAIR use of OSHI assets
 --> Potential RQ: How are OSHI projects being preserved? How can OSHI assets be archived and made accessible for future makers and users?
 
